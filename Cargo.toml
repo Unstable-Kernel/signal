@@ -1,0 +1,9 @@
+[package]
+name = "kernel-signal"
+version = "0.1.0"
+edition = "2021"
+description = "Pheromone signaling systems: diffusion, evaporation, chemotaxis"
+license = "MIT"
+repository = "https://github.com/Unstable-Kernel/signal"
+
+[dependencies]
